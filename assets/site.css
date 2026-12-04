@@ -33,7 +33,7 @@ p{margin:0 0 1em}
 /* Knapper */
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:17px;text-decoration:none;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s,transform .2s}
 .btn svg{width:18px;height:18px;flex:none}
-.btn-primary{background:var(--teal);color:var(--on-teal)}
+.btn-primary{background:#d2481f;color:#fff}
 .btn-primary:hover{background:var(--cream);color:#1b1918}
 .btn-ghost{border-color:currentColor;color:var(--heading)}
 .btn-ghost:hover{background:var(--heading);color:var(--bg)}
@@ -290,7 +290,7 @@ p{margin:0 0 1em}
 .main-nav .mega-cats a{display:flex;justify-content:space-between;text-transform:none;letter-spacing:.01em;font-weight:400;font-size:18px;padding:8px 12px;border-radius:12px}
 .main-nav .mega-cats a.active,.main-nav .mega-cats a:hover{background:rgba(255,239,180,.09);color:var(--heading)}
 .mega-cats span{color:var(--muted)}
-.mega-all{margin-top:auto;align-self:flex-start;font-size:14px!important;color:var(--on-teal)!important;padding:0 18px!important;min-height:44px}
+.mega-all{margin-top:auto;align-self:flex-start;font-size:14px!important;color:#fff!important;padding:0 18px!important;min-height:44px}
 .mega-preview{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface);min-height:400px}
 .mega-pane{display:none;flex-direction:column;height:100%}
 .mega-pane.active{display:flex}
