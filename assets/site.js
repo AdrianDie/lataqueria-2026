@@ -32,9 +32,9 @@
   drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drawer.classList.contains('open')) setMenu(false); });
 
-  // Herovideo: kun på store skjermer uten redusert bevegelse (sparer data på mobil)
+  // Herovideo: lastes etter bildet, hoppes over ved redusert bevegelse eller datasparing
   var media = document.querySelector('.hero-media[data-video]');
-  if (media && window.matchMedia('(min-width: 900px) and (prefers-reduced-motion: no-preference)').matches) {
+  if (media && window.matchMedia('(prefers-reduced-motion: no-preference)').matches && !(navigator.connection && navigator.connection.saveData)) {
     var v = document.createElement('video');
     v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
     v.setAttribute('aria-hidden', 'true');

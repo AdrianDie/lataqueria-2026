@@ -84,10 +84,14 @@ p{margin:0 0 1em}
 .hcard span{font-size:16px;color:var(--text)}
 .hcard.wide{grid-column:1/-1;min-height:120px}
 @media (max-width:900px){
-  .hero{min-height:86svh;padding-top:120px}
+  .hero{min-height:86svh;padding:120px 0 28px}
   .hero-grid{grid-template-columns:1fr}
-  /* Mobil: hero-kortene gjentar innhold som kommer lenger ned (taco buffet, catering, Wolt), så de skjules her */
-  .hero-cards{display:none}
+  /* Mobil: snarveiene som en rolig sveipe-rad nederst i heroen */
+  .hero-cards{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin:0 -20px;padding:4px 20px 6px;scrollbar-width:none}
+  .hero-cards::-webkit-scrollbar{display:none}
+  .hcard,.hcard.wide{flex:0 0 46%;min-height:112px;padding:12px;scroll-snap-align:start}
+  .hcard strong{font-size:18px}
+  .hcard span{font-size:14px}
 }
 
 /* Rullende retter */
