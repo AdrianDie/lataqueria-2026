@@ -84,8 +84,10 @@ p{margin:0 0 1em}
 .hcard span{font-size:16px;color:var(--text)}
 .hcard.wide{grid-column:1/-1;min-height:120px}
 @media (max-width:900px){
-  .hero{min-height:auto;padding-top:120px}
+  .hero{min-height:86svh;padding-top:120px}
   .hero-grid{grid-template-columns:1fr}
+  /* Mobil: hero-kortene gjentar innhold som kommer lenger ned (taco buffet, catering, Wolt), så de skjules her */
+  .hero-cards{display:none}
 }
 
 /* Rullende retter */
